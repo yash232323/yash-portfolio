@@ -114,46 +114,25 @@ export default function Home() {
           />
 
           
-<div className="project-card">
-  <div className="project-icon">👗</div>
-  <span className="section-label">AI / AR PROJECT</span>
-  <h3>Insta-Try</h3>
-  <p>
-    An AI-powered virtual fashion try-on experience
-    combining Generative AI and Augmented Reality
-    to help users visualize fashion items.
-  </p>
-  <div className="project-links">
-    <a
-      href="https://instatry-app.web.app/"
-      target="_blank"
-      rel="noreferrer"
-    >
-      Live Demo ↗
-    </a>
-  </div>
-</div>
+<Project
+  number="02"
+  name="Insta-Try — AI Virtual Fashion Try-On"
+  category="GENERATIVE AI · AUGMENTED REALITY"
+  description="An AI-powered virtual fashion try-on platform that combines Generative AI and Augmented Reality to help users visualize fashion items and explore their style."
+  tech="Generative AI · Augmented Reality · JavaScript · Web Technologies"
+  liveUrl="https://instatry-app.web.app/"
+  githubUrl=""
+/>
 
-<div className="project-card">
-  <div className="project-icon">🤖</div>
-  <span className="section-label">AI WEB APPLICATION</span>
-  <h3>AI Municipal Chatbot</h3>
-  <p>
-    An AI-based municipal chatbot project designed
-    to help users access municipal information and
-    assistance.
-  </p>
-  <div className="project-links">
-    <a
-      href="https://github.com/yash232323/ai-municipal-chatbot"
-      target="_blank"
-      rel="noreferrer"
-    >
-      GitHub ↗
-    </a>
-  </div>
-</div>
-
+<Project
+  number="03"
+  name="AI Municipal Chatbot"
+  category="ARTIFICIAL INTELLIGENCE · WEB APPLICATION"
+  description="An AI-based municipal chatbot designed to help users access municipal information and receive assistance through a conversational interface."
+  tech="AI · JavaScript · Web Technologies"
+  liveUrl=""
+  githubUrl="https://github.com/yash232323/ai-municipal-chatbot"
+/>
           
 <Project
   number="04"
