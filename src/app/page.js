@@ -113,21 +113,46 @@ export default function Home() {
             tech="Python · AI · Web"
           />
 
-          <Project
-            number="02"
-            name="Insta-Try"
-            category="AI & E-COMMERCE"
-            description="An AI and AR-powered virtual fashion try-on concept designed to improve online shopping experiences."
-            tech="AI · AR · Web"
-          />
+          
+<div className="project-card">
+  <div className="project-icon">👗</div>
+  <span className="section-label">AI / AR PROJECT</span>
+  <h3>Insta-Try</h3>
+  <p>
+    An AI-powered virtual fashion try-on experience
+    combining Generative AI and Augmented Reality
+    to help users visualize fashion items.
+  </p>
+  <div className="project-links">
+    <a
+      href="https://instatry-app.web.app/"
+      target="_blank"
+      rel="noreferrer"
+    >
+      Live Demo ↗
+    </a>
+  </div>
+</div>
 
-          <Project
-            number="03"
-            name="Municipal Portal"
-            category="WEB DEVELOPMENT"
-            description="A web application project developed using frontend technologies."
-            tech="HTML · CSS · JavaScript"
-          />
+<div className="project-card">
+  <div className="project-icon">🤖</div>
+  <span className="section-label">AI WEB APPLICATION</span>
+  <h3>AI Municipal Chatbot</h3>
+  <p>
+    An AI-based municipal chatbot project designed
+    to help users access municipal information and
+    assistance.
+  </p>
+  <div className="project-links">
+    <a
+      href="https://github.com/yash232323/ai-municipal-chatbot"
+      target="_blank"
+      rel="noreferrer"
+    >
+      GitHub ↗
+    </a>
+  </div>
+</div>
 
           
 <Project
