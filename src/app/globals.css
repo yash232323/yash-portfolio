@@ -704,3 +704,25 @@ button {
   color: #888;
   font-size: 13px;
 }
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.project-links a {
+  display: inline-flex;
+  padding: 10px 17px;
+  border: 1px solid var(--accent);
+  border-radius: 30px;
+  color: var(--accent);
+  font-size: 12px;
+  transition: 0.3s ease;
+}
+
+.project-links a:hover {
+  background: var(--accent);
+  color: #101010;
+}

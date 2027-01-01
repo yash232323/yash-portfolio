@@ -129,13 +129,17 @@ export default function Home() {
             tech="HTML · CSS · JavaScript"
           />
 
-          <Project
-            number="04"
-            name="AI Travel Planner"
-            category="FULL-STACK DEVELOPMENT"
-            description="An AI travel planning application that helps users create personalized trips and itineraries."
-            tech="Next.js · AI · APIs"
-          />
+          
+<Project
+  number="04"
+  name="Voyage AI — AI Travel Planner"
+  category="GENERATIVE AI · FULL-STACK"
+  description="A Gemini-powered travel planner that generates personalized day-by-day itineraries, interactive destination maps, restaurant recommendations and saved trips."
+  tech="Next.js · TypeScript · Gemini API · Leaflet · OpenStreetMap · Three.js"
+  liveUrl="https://voyage-ai-travel-planner-theta.vercel.app"
+  githubUrl="https://github.com/yash232323/voyage-ai-travel-planner"
+/>
+
         </div>
       </section>
 
@@ -337,7 +341,16 @@ export default function Home() {
   );
 }
 
-function Project({ number, name, category, description, tech }) {
+
+function Project({
+  number,
+  name,
+  category,
+  description,
+  tech,
+  liveUrl,
+  githubUrl,
+}) {
   return (
     <motion.article
       className="project-card"
@@ -356,8 +369,21 @@ function Project({ number, name, category, description, tech }) {
         <span>{category}</span>
         <h3>{name}</h3>
         <p>{description}</p>
-        <div className="project-tech">
-          {tech}
+
+        <div className="project-tech">{tech}</div>
+
+        <div className="project-links">
+          {liveUrl && (
+            <a href={liveUrl} target="_blank" rel="noreferrer">
+              Live Demo ↗
+            </a>
+          )}
+
+          {githubUrl && (
+            <a href={githubUrl} target="_blank" rel="noreferrer">
+              GitHub ↗
+            </a>
+          )}
         </div>
       </div>
     </motion.article>
